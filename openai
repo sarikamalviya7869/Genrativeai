@@ -1,0 +1,10 @@
+from dotenv import load_dotenv
+load_dotenv()
+from langchain_groq import ChatGroq
+from langchain.chat_models import init_chat_model
+from rich import print
+
+
+model = ChatGroq(model="groq:openai/gpt-oss-20b",temprature=2)
+response = model.invoke("give me cloth shop in one word one answer")
+print(response.content)
