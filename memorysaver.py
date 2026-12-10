@@ -35,3 +35,7 @@ while True:
         break
     res = app.invoke({"messages": [("human", question)]}, config=config)   # only the new message
     print("AI:", res["messages"][-1].content)
+
+
+#checkpoints = list(memory.list(config))
+
